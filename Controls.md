@@ -10,6 +10,6 @@ Waypoints/Teleport: Tab
 
 Screenshot/Postcard: P
 
-"Periscope View": Space
+"Periscope View": Space Bar
 
 Flashlight: F
