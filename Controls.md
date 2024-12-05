@@ -2,6 +2,8 @@ Navigate: WASD
 
 Turn: Mouselook
 
+Always walk: `
+
 Sprint: Left Shift
 
 Waypoints/Teleport: Tab
