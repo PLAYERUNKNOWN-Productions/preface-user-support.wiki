@@ -2,7 +2,7 @@ Navigate: WASD
 
 Turn: Mouselook
 
-Always walk: `
+Auto-walk: `
 
 Sprint: Left Shift
 
