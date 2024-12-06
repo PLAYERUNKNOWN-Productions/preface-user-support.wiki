@@ -8,7 +8,7 @@ Press F5, and your current position will be copied to the clipboard as a deeplin
 # How to Use a Deeplink?
 **First way:** Click the deeplink. If _Preface_ is already running, it will fast-travel you to the position described. If not, _Preface_ will start and take you to the same position.
 
-**Second way:** To fast-travel using a deeplink, copy it (Ctrl+V), and then press F6 in _Preface_ to jump to that position.
+**Second way:** To fast-travel using a deeplink, copy it (Ctrl+C), and then press F6 in _Preface_ to jump to that position.
 
 ## There is a Scary Message Box!
 When you click a deeplink in your web browser, you may see a message box like the one below. This is normal. You can safely click 'Open ecs_techdemo_app.exe.' To avoid seeing this message again, check the box to always allow links of this type.
