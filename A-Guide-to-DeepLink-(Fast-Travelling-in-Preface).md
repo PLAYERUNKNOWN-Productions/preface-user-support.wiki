@@ -16,4 +16,5 @@ When you click a deeplink in your web browser, you may see a message box like th
 ![Example of the warning message box when opening a deeplink](https://github.com/user-attachments/assets/58b2daca-c3dd-4d31-b0ee-f82e31c3a8ce)
 # Some Deeplinks
 [preface://bookmarks?longitude=-0.223682&latitude=-0.406414&altitude=6374627.976318&rotation=-3.131807,1.016779,-2.925474&name=temperate_broadleaf_forest](preface://bookmarks?longitude=-0.223682&latitude=-0.406414&altitude=6374627.976318&rotation=-3.131807,1.016779,-2.925474&name=temperate_broadleaf_forest)
+
 [preface://bookmarks?longitude=-0.074823&latitude=-0.030872&altitude=6373293.349609&rotation=-1.672592,-1.317769,-1.552411&name=desert_xeric_shrublands](preface://bookmarks?longitude=-0.074823&latitude=-0.030872&altitude=6373293.349609&rotation=-1.672592,-1.317769,-1.552411&name=desert_xeric_shrublands)
