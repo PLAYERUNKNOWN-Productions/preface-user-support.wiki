@@ -9,15 +9,20 @@ As of now (December 7th 2024), the game contains a check to see if a debugger is
 
 There are many ways to do this, but here is a simple method I found:
 1. Download Visual Studio (e.g. [Visual Studio 2022 Community](https://visualstudio.microsoft.com/en/vs/community/)). During installation, make sure to install the "C++ Desktop Development" workload.
-3. Start Visual Studio 2022. You can either create an empty C++ project or just click "Continue without code" in the start-up menu  
+
+2. Start Visual Studio 2022. You can either create an empty C++ project or just click "Continue without code" in the start-up menu  
 ![grafik](https://github.com/user-attachments/assets/1b6db32e-8900-48ef-b601-e017d2ee3e9d)
-5. Start the game. Once it is running, go back to Visual Studio and in the top toolbar click "Attach..." next to the green play button  
+
+3. Start the game. Once it is running, go back to Visual Studio and in the top toolbar click "Attach..." next to the green play button  
 ![grafik](https://github.com/user-attachments/assets/389dd3de-4a7c-4ba8-b15c-5625021c6b6d)
-6. In the process selection popup, select "ecs_techdemo_app.exe"  
+
+4. In the process selection popup, select "ecs_techdemo_app.exe"  
 ![grafik](https://github.com/user-attachments/assets/9c96fc44-a6a4-4507-8217-c4cca415fca2)
-7. Go back to the game. In the bottom left corner, the brackets should now say "(dev)" instead of "(prod)"  
+
+5. Go back to the game. In the bottom left corner, the brackets should now say "(dev)" instead of "(prod)"  
 ![grafik](https://github.com/user-attachments/assets/aab854d7-79e0-46a3-b12e-04bf753b7474)
-8. Congratulations! You are now a developer ;) Simply hit F2 now to open the debug console at the top of the screen:  
+
+6. Congratulations! You are now a developer ;) Simply hit F2 now to open the debug console at the top of the screen:  
 ![grafik](https://github.com/user-attachments/assets/1358db24-630c-4662-9b0a-d01a9c9755f4)
 
 ## How do I use it?
