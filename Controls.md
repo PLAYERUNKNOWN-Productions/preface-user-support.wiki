@@ -1,4 +1,3 @@
-# Contols:
 Here are all the basic and "hidden" controls as of V1.2
 
 ## Basic Controls:
