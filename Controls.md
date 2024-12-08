@@ -34,6 +34,7 @@ for V1.2, 08 dec 2024
 3. You can open this with notepad, Notepad++ or any other editor
 
 4. replace the 3rd 0 with 1 and save the file
+
 For a hide UI toggle:
 On line 12 (hide_ui)
 Press F3 while playing to enable or disable the UI/Overlay (This also disables all the menus (Settings, Postcard, Waypoints))
