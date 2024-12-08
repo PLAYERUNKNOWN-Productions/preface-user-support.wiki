@@ -25,6 +25,12 @@ Flashlight: F
 ## Extra controls: (And how to enable them) 
 for V1.2, 08 dec 2024
 
+Toggle fast speed: Double tap O (the letter)
+
+Toggle hide UI: F3
+
+Zoom in/out with periscope: Scroll wheel
+
 ### To enable the extra controls:
 1. Navigate the install folder for Preface
 (An easy way to do this is to right-click on Preface in your steam library, select Properties, click on the Installed Files tab and then Browse.)
@@ -33,18 +39,17 @@ for V1.2, 08 dec 2024
 
 3. You can open this with notepad, Notepad++ or any other editor
 
-4. replace the 3rd 0 with 1 and save the file
+4.  <br/>
+    For a hide UI toggle: 
+    On line 12 (hide_ui) replace the 3rd 0 with 1 and save the file <br/>
+    Press F3 while playing to enable or disable the UI/Overlay (This also disables all the menus (Settings, Postcard, Waypoints))
 
-For a hide UI toggle:
-On line 12 (hide_ui)
-Press F3 while playing to enable or disable the UI/Overlay (This also disables all the menus (Settings, Postcard, Waypoints))
+    For fast movement:
+    On line 35 (toggle_camera_mode) replace the 3rd 0 with 1 and save the file <br/>
+    Press the Letter O twice while playing to enable or disable fast movement
 
-For fast movement:
-On line 35 (toggle_camera_mode) 
-Press the letter O twice while playing to enable or disable fast movement
-
-For periscope zoom:
-In melba_cofig, open features.sql, replace the 0 for a 1 at periscope_zoom and save the file
-While using the periscope, use the scroll wheel to zoom in and out
+    For periscope zoom:
+    In melba_cofig, open features.sql, replace the 0 for a 1 at periscope_zoom and save the file <br/>
+    While using the periscope, use the scroll wheel to zoom in and out
 
 (credits to @RoboDanjal on Discord for finding the melba_config)
